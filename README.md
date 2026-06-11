@@ -246,14 +246,6 @@ python scripts_run/summarize_pose_eval.py
 
 This codebase builds on several excellent open-source projects, especially [WildGS-SLAM](https://github.com/GradientSpaces/WildGS-SLAM), [MonoGS](https://github.com/muskie82/MonoGS), [DROID-SLAM](https://github.com/princeton-vl/DROID-SLAM), [Splat-SLAM](https://github.com/google-research/Splat-SLAM), [GIORIE-SLAM](https://github.com/zhangganlin/GlORIE-SLAM), [nerf-on-the-go](https://github.com/cvg/nerf-on-the-go), and [Metric3D V2](https://github.com/YvanYin/Metric3D). We thank the original authors for releasing their code.
 
-## Citation
-
-This repository was developed as a four-person course project; the accompanying MoPe workshop paper is a single-author manuscript that builds on this shared codebase. If you use this code, please credit all of its contributors:
-
-```text
-Qixin Xiao
-```
-
 ## Contact
 
 For questions, please contact [Qixin Xiao](mailto:qxiaocs@umich.edu).
