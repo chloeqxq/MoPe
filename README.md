@@ -226,29 +226,6 @@ Then:
 python run.py /path/to/your_config.yaml
 ```
 
-## Experimental Results
-
-We summarize the main quantitative results with the four tables below.
-
-<p align="center">
-  <img src="./media/readme_tables/table1_tracking.png" alt="Table I tracking performance across dynamic datasets" width="60%">
-</p>
-
-<p align="center">
-  <img src="./media/readme_tables/table2_mocap_comparison.png" alt="Table II Wild-SLAM MoCap comparison" width="100%">
-</p>
-
-<table align="center">
-  <tr>
-    <td align="center" valign="top">
-      <img src="./media/readme_tables/table3_wandering_cleanup.png" alt="Table III iphone wandering artifact-focused comparison" width="100%">
-    </td>
-    <td align="center" valign="top">
-      <img src="./media/readme_tables/table4_ablation.png" alt="Table IV iphone wandering ablation study" width="100%">
-    </td>
-  </tr>
-</table>
-
 ## Outputs and Evaluation
 
 After a run, the most useful files are:
