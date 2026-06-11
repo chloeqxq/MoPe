@@ -1,19 +1,13 @@
 <div align="center">
-  <h1>TEG-SLAM: Temporal Evidence Guided Monocular Gaussian SLAM via Memory-Aware Uncertainty Filtering</h1>
+  <h1>MoPe: Motion Permanence for Robust Monocular Gaussian Mapping in Dynamic Environments</h1>
   <p>
-    <strong>Qixin Xiao</strong> ·
-    <strong>Sean Lin</strong> ·
-    <strong>Wenjun Cheng</strong> ·
-    <strong>Kyle Kai Shuo Chang</strong>
+    <strong>Qixin Xiao</strong>
   </p>
   <p><strong>University of Michigan, Ann Arbor</strong></p>
-  <p>
-    Built on top of <a href="https://github.com/GradientSpaces/WildGS-SLAM">WildGS-SLAM</a>
-  </p>
 </div>
 
 <p align="center">
-  <img src="./TEG-SLAM-horizon.png" alt="TEG-SLAM pipeline" width="100%">
+  <img src="./main_fig.png" alt="TEG-SLAM pipeline" width="100%">
 </p>
 
 <p align="center">
