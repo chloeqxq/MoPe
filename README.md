@@ -274,7 +274,7 @@ This codebase builds on several excellent open-source projects, especially [Wild
 This repository was developed as a four-person course project; the accompanying MoPe workshop paper is a single-author manuscript that builds on this shared codebase. If you use this code, please credit all of its contributors:
 
 ```text
-Qixin Xiao, Sean Lin, Wenjun Cheng, Kyle Kai Shuo Chang
+Qixin Xiao
 ```
 
 ## Contact
